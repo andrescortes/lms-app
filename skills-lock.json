@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "angular-developer": {
+      "commit": "a61e759e3ed3bd99d2ca145cd269803a2dbe09ee",
+      "computedHash": "900bf1e588493bff4fd75d385820906c48a5f18ef0b7e11e0b53d23f3ccc0a86",
+      "skillPath": "angular-developer/SKILL.md",
+      "source": "angular/skills",
+      "sourceType": "github"
+    },
+    "angular-material-developer": {
+      "commit": "0f13501511429fe3d89b9619ec7fb6e0f97ca1ff",
+      "computedHash": "407f490e432520edeb1ad981454f9858dda6e465dc61ba550596c8f574e22d25",
+      "skillPath": "skills/angular-material-developer/SKILL.md",
+      "source": "mofirojean/angular-ui-skills",
+      "sourceType": "github"
+    },
+    "tailwind-design-system": {
+      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "computedHash": "c807f0c9619e8c389879f55846c2e395956f1073ab6d01a93fbb30b340015ab1",
+      "skillPath": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "typescript-advanced-types": {
+      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "computedHash": "34c5b3863fde1fc85981ac583ecaf0140471b374d0b7002ac5bc0bea2cf38b24",
+      "skillPath": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "10c940056cce709c05df020b40e7113d62b3a30e",
+      "computedHash": "608f852279c8d796c1e59ddb5a020c1d4f50918d4fea47fe0a8bc6571729cf59",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
