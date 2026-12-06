@@ -1,0 +1,72 @@
+<section class="matching-game" aria-label="Matching exercise">
+  <p class="game-hint m-0 mb-3 text-sm text-slate-600">
+    Tap a clue, then tap its pronoun. Tap a paired clue to release it.
+  </p>
+
+  <div class="boards grid grid-cols-1 gap-4 min-[36rem]:grid-cols-2">
+    <div class="tile-col flex flex-col gap-2 rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-3" role="group" aria-label="Clues">
+      @for (clue of clues(); track clue) {
+        <button
+          type="button"
+          class="tile flex min-h-10 cursor-pointer items-center justify-between gap-2 rounded-xl border border-slate-400 bg-white px-3.5 py-1.5 text-left text-base font-semibold text-slate-900 transition-[border-color,background-color] duration-[120ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] motion-reduce:transition-none enabled:hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&.tile--paired]:cursor-pointer [&.tile--paired]:border-green-600 [&.tile--paired]:bg-green-50 [&.tile--selected]:border-blue-700 [&.tile--selected]:bg-blue-100 [&.tile--selected]:shadow-[0_0_0_2px_#1d4ed833]"
+          [class.tile--selected]="selectedClue() === clue"
+          [class.tile--paired]="pairedWith(clue) !== null"
+          [attr.aria-pressed]="selectedClue() === clue"
+          [attr.aria-label]="
+            pairedWith(clue)
+              ? clue + ' paired with ' + pairedWith(clue) + '. Tap to release.'
+              : 'Clue ' + clue
+          "
+          (click)="tapClue(clue)"
+        >
+          <span>{{ clue }}</span>
+          @if (pairedWith(clue); as pronoun) {
+            <span class="tile-linked text-sm font-bold text-green-800" aria-hidden="true">&#8594; {{ pronoun }}</span>
+          }
+        </button>
+      }
+    </div>
+
+    <div class="tile-col flex flex-col gap-2 rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-3" role="group" aria-label="Pronouns">
+      @for (pronoun of tiles(); track pronoun) {
+        <button
+          type="button"
+          class="tile tile--pronoun flex min-h-10 cursor-pointer items-center justify-between gap-2 rounded-xl border border-slate-400 bg-white px-3.5 py-1.5 text-left text-base font-semibold text-slate-900 transition-[border-color,background-color] duration-[120ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] motion-reduce:transition-none enabled:hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&.tile--used]:border-green-600 [&.tile--used]:bg-green-50 [&.tile--used]:text-green-800"
+          [class.tile--used]="usedPronouns().has(pronoun)"
+          [disabled]="locked()"
+          [attr.aria-label]="'Pronoun ' + pronoun + (usedPronouns().has(pronoun) ? ', in use' : '')"
+          (click)="tapPronoun(pronoun)"
+        >
+          {{ pronoun }}
+        </button>
+      }
+    </div>
+  </div>
+
+  <div class="game-actions mt-4 flex gap-2">
+    <button
+      type="button"
+      class="ghost-btn inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-xl border border-slate-400 bg-white px-4 py-2 text-[0.9375rem] font-semibold text-slate-900 enabled:hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-default disabled:text-slate-400"
+      [disabled]="locked() || pairings().length === 0"
+      (click)="resetBoard()"
+    >
+      <app-lucide-icon name="reset" [size]="16"></app-lucide-icon>
+      <span>Reset</span>
+    </button>
+    <button
+      type="button"
+      mat-flat-button
+      color="primary"
+      class="check-btn h-11! rounded-xl! px-5! text-base! font-semibold! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+      [disabled]="!isComplete() || locked()"
+      (click)="check()"
+    >
+      <span class="inline-flex items-center gap-2">
+        <app-lucide-icon name="check" [size]="18"></app-lucide-icon>
+        <span>Check answer</span>
+      </span>
+    </button>
+  </div>
+
+  <p class="sr-only" role="status" aria-live="polite">{{ announcement() }}</p>
+</section>

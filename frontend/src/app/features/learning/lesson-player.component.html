@@ -1,0 +1,177 @@
+<main class="player mx-auto max-w-[52rem] p-4">
+  @if (store.error(); as error) {
+    <div
+      class="error-banner mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border-2 border-red-600 bg-red-50 px-4 py-3"
+      role="alert"
+    >
+      <p class="error-text m-0 text-[0.9375rem] text-red-800">{{ error }}</p>
+      <button
+        type="button"
+        mat-flat-button
+        color="primary"
+        class="retry-btn h-10! rounded-xl! px-4! text-[0.9375rem]! font-semibold! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+        (click)="onRetry()"
+      >
+        <span class="inline-flex items-center gap-1.5">
+          <app-lucide-icon name="reset" [size]="16"></app-lucide-icon>
+          <span>Try again</span>
+        </span>
+      </button>
+    </div>
+  }
+
+  @if (store.isLoading()) {
+    <div class="my-8 flex flex-col items-center gap-3">
+      <mat-spinner diameter="40"></mat-spinner>
+      <p class="stage-message m-0 text-center text-slate-600" role="status">Loading lesson…</p>
+    </div>
+  } @else if (lesson(); as currentLesson) {
+    <header class="player-header mb-4">
+      <h1 class="lesson-title m-0 mb-3 text-[1.375rem] text-slate-900">{{ currentLesson.title }}</h1>
+
+      <nav class="steps mb-3 flex gap-2" aria-label="Lesson stages">
+        <span
+          class="step rounded-full border border-slate-300 bg-slate-50 px-3.5 py-1 text-[0.8125rem] font-semibold text-slate-500 [&.step--active]:border-blue-700 [&.step--active]:bg-blue-700 [&.step--active]:text-white"
+          [class.step--active]="store.step() === 'theory'"
+          [attr.aria-current]="store.step() === 'theory' ? 'step' : null"
+          >Theory</span
+        >
+        <span
+          class="step rounded-full border border-slate-300 bg-slate-50 px-3.5 py-1 text-[0.8125rem] font-semibold text-slate-500 [&.step--active]:border-blue-700 [&.step--active]:bg-blue-700 [&.step--active]:text-white"
+          [class.step--active]="store.step() === 'practice'"
+          [attr.aria-current]="store.step() === 'practice' ? 'step' : null"
+          >Practice</span
+        >
+        <span
+          class="step rounded-full border border-slate-300 bg-slate-50 px-3.5 py-1 text-[0.8125rem] font-semibold text-slate-500 [&.step--active]:border-blue-700 [&.step--active]:bg-blue-700 [&.step--active]:text-white"
+          [class.step--active]="store.step() === 'summary'"
+          [attr.aria-current]="store.step() === 'summary' ? 'step' : null"
+          >Summary</span
+        >
+      </nav>
+
+      <div
+        class="progress h-2 overflow-hidden rounded-full bg-slate-200"
+        role="progressbar"
+        [attr.aria-valuenow]="store.progressPercent()"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        [attr.aria-label]="'Lesson progress: ' + store.progressPercent() + '%'"
+      >
+        <div
+          class="progress-fill h-full rounded-full bg-blue-700 transition-[width] duration-[240ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] motion-reduce:transition-none"
+          [style.width.%]="store.progressPercent()"
+        ></div>
+      </div>
+
+      @if (store.step() === 'practice') {
+        <p class="exercise-counter mb-0 mt-2 text-[0.8125rem] text-slate-600">
+          Exercise {{ store.exerciseIndex() + 1 }} of {{ store.totalExercises() }}
+        </p>
+      }
+    </header>
+
+    @switch (store.step()) {
+      @case ('theory') {
+        <app-theory-cards
+          [cards]="currentLesson.theoryCards"
+          (startPractice)="store.startPractice()"
+        />
+      }
+      @case ('practice') {
+        @for (ex of practiceExercises(); track ex.id) {
+          <section
+            class="exercise rounded-xl border border-slate-200 bg-white p-4"
+            [attr.aria-label]="'Exercise ' + (store.exerciseIndex() + 1) + ' of ' + store.totalExercises()"
+          >
+            <p class="exercise-prompt mb-3 mt-0 text-[1.0625rem] font-semibold text-slate-900">{{ ex.prompt }}</p>
+
+            @switch (ex.type) {
+              @case ('drag_drop_sentence') {
+                @if (dragDrop(); as data) {
+                  <app-drag-drop-sentence
+                    [words]="data.words"
+                    [slots]="data.slots"
+                    [locked]="locked()"
+                    (submit)="onDragDropSubmit($event)"
+                  />
+                }
+              }
+              @case ('matching_puzzle') {
+                @if (matching(); as data) {
+                  <app-matching-puzzle
+                    [clues]="data.clues"
+                    [locked]="locked()"
+                    (submit)="onMatchingSubmit($event)"
+                  />
+                }
+              }
+              @case ('guess_the_word') {
+                @if (guess(); as data) {
+                  <app-guess-the-word
+                    [clue]="data.clue"
+                    [hintFirst]="data.hintFirst"
+                    [hintTip]="data.hintTip"
+                    [locked]="locked()"
+                    (submit)="onGuessSubmit($event)"
+                    (hintUsed)="onHintUsed($event)"
+                  />
+                }
+              }
+              @case ('multiple_choice') {
+                @if (choice(); as data) {
+                  <div
+                    class="choice-game flex flex-col gap-2"
+                    role="radiogroup"
+                    [attr.aria-label]="'Answer options for this exercise'"
+                  >
+                    @for (option of data.options; track option; let i = $index) {
+                      <button
+                        type="button"
+                        role="radio"
+                        class="choice-btn min-h-11 cursor-pointer rounded-xl border border-slate-400 bg-white px-4 py-2 text-left text-base font-semibold text-slate-900 enabled:hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-default disabled:text-slate-400 [&.choice-btn--selected]:border-blue-700 [&.choice-btn--selected]:bg-blue-100"
+                        [class.choice-btn--selected]="choiceIndex() === i"
+                        [attr.aria-checked]="choiceIndex() === i"
+                        [disabled]="locked()"
+                        (click)="selectChoice(i)"
+                      >
+                        {{ option }}
+                      </button>
+                    }
+                    <button
+                      type="button"
+                      mat-flat-button
+                      color="primary"
+                      class="check-btn mt-2! h-11! self-start! rounded-xl! px-5! text-base! font-semibold! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+                      [disabled]="choiceIndex() === null || locked()"
+                      (click)="submitChoice()"
+                    >
+                      <span class="inline-flex items-center gap-2">
+                        <app-lucide-icon name="check" [size]="18"></app-lucide-icon>
+                        <span>Check answer</span>
+                      </span>
+                    </button>
+                  </div>
+                }
+              }
+            }
+          </section>
+
+          @if (feedbackResult(); as res) {
+            <app-feedback-banner [result]="res" (proceed)="onContinue()" />
+          }
+        }
+      }
+      @case ('summary') {
+        <app-lesson-summary
+          [accuracyPercent]="store.accuracyPercent()"
+          [xpEarned]="summaryXp()"
+          [bestStreak]="store.bestStreak()"
+          (continueToNext)="onNextLesson()"
+        />
+      }
+    }
+  } @else if (store.error() === null) {
+    <p class="stage-message my-8 text-center text-slate-600" role="alert">This lesson is not available.</p>
+  }
+</main>

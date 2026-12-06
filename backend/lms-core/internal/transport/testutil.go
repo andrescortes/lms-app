@@ -84,6 +84,53 @@ func (m *MockLevelStore) ListLevels(ctx context.Context) ([]model.CEFRLevel, err
 // Ensure MockLevelStore implements LevelStoreInterface
 var _ store.LevelStoreInterface = (*MockLevelStore)(nil)
 
+// MockLearningStore is a mock implementation of the LearningStoreInterface for testing.
+type MockLearningStore struct {
+	LoadUnitsWithProgressFunc func(ctx context.Context, userID, level string) ([]model.Unit, error)
+	LoadLessonFunc            func(ctx context.Context, lessonID string) (*model.LessonRow, []model.ExerciseRow, error)
+	GetExerciseFunc           func(ctx context.Context, exerciseID string) (*model.ExerciseRow, error)
+	RecordSubmissionFunc      func(ctx context.Context, submission model.SubmissionRow) error
+	CompleteLessonFunc        func(ctx context.Context, userID, lessonID string) (model.ProgressSummary, error)
+}
+
+func (m *MockLearningStore) LoadUnitsWithProgress(ctx context.Context, userID, level string) ([]model.Unit, error) {
+	if m.LoadUnitsWithProgressFunc != nil {
+		return m.LoadUnitsWithProgressFunc(ctx, userID, level)
+	}
+	return nil, nil
+}
+
+func (m *MockLearningStore) LoadLesson(ctx context.Context, lessonID string) (*model.LessonRow, []model.ExerciseRow, error) {
+	if m.LoadLessonFunc != nil {
+		return m.LoadLessonFunc(ctx, lessonID)
+	}
+	return nil, nil, nil
+}
+
+func (m *MockLearningStore) GetExercise(ctx context.Context, exerciseID string) (*model.ExerciseRow, error) {
+	if m.GetExerciseFunc != nil {
+		return m.GetExerciseFunc(ctx, exerciseID)
+	}
+	return nil, nil
+}
+
+func (m *MockLearningStore) RecordSubmission(ctx context.Context, submission model.SubmissionRow) error {
+	if m.RecordSubmissionFunc != nil {
+		return m.RecordSubmissionFunc(ctx, submission)
+	}
+	return nil
+}
+
+func (m *MockLearningStore) CompleteLesson(ctx context.Context, userID, lessonID string) (model.ProgressSummary, error) {
+	if m.CompleteLessonFunc != nil {
+		return m.CompleteLessonFunc(ctx, userID, lessonID)
+	}
+	return model.ProgressSummary{}, nil
+}
+
+// Ensure MockLearningStore implements LearningStoreInterface
+var _ store.LearningStoreInterface = (*MockLearningStore)(nil)
+
 // testLevels returns a standard set of test levels.
 func testLevels() []model.CEFRLevel {
 	return []model.CEFRLevel{

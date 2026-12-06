@@ -29,7 +29,7 @@ func TestRouter_HealthEndpoint(t *testing.T) {
 	healthHandler := NewHealthHandler(db)
 	levelHandler := NewLevelHandler(nil) // Not used for health check
 
-	router := NewRouter(healthHandler, levelHandler)
+	router := NewRouter(healthHandler, levelHandler, NewLearningHandler(&MockLearningStore{}))
 
 	req := httptest.NewRequest(http.MethodGet, "/health", nil)
 	rr := httptest.NewRecorder()
@@ -57,7 +57,7 @@ func TestRouter_LevelsEndpoint(t *testing.T) {
 	healthHandler := NewHealthHandler(nil) // Not used
 	levelHandler := NewLevelHandler(mockStore)
 
-	router := NewRouter(healthHandler, levelHandler)
+	router := NewRouter(healthHandler, levelHandler, NewLearningHandler(&MockLearningStore{}))
 
 	req := httptest.NewRequest(http.MethodGet, "/api/lms/levels", nil)
 	req.Header.Set("X-User-ID", "user-123")
@@ -88,7 +88,7 @@ func TestRouter_LevelsEndpoint_WithoutAuth(t *testing.T) {
 	healthHandler := NewHealthHandler(nil)
 	levelHandler := NewLevelHandler(mockStore)
 
-	router := NewRouter(healthHandler, levelHandler)
+	router := NewRouter(healthHandler, levelHandler, NewLearningHandler(&MockLearningStore{}))
 
 	req := httptest.NewRequest(http.MethodGet, "/api/lms/levels", nil)
 	// No auth headers
@@ -116,7 +116,7 @@ func TestRouter_NotFound(t *testing.T) {
 	healthHandler := NewHealthHandler(db)
 	levelHandler := NewLevelHandler(nil)
 
-	router := NewRouter(healthHandler, levelHandler)
+	router := NewRouter(healthHandler, levelHandler, NewLearningHandler(&MockLearningStore{}))
 
 	req := httptest.NewRequest(http.MethodGet, "/unknown", nil)
 	rr := httptest.NewRecorder()
@@ -142,7 +142,7 @@ func TestRouter_MethodNotAllowed(t *testing.T) {
 	healthHandler := NewHealthHandler(db)
 	levelHandler := NewLevelHandler(nil)
 
-	router := NewRouter(healthHandler, levelHandler)
+	router := NewRouter(healthHandler, levelHandler, NewLearningHandler(&MockLearningStore{}))
 
 	// Health only accepts GET
 	req := httptest.NewRequest(http.MethodPost, "/health", nil)
@@ -174,7 +174,7 @@ func TestRouter_RecoveryMiddleware(t *testing.T) {
 
 	healthHandler := NewHealthHandler(db)
 
-	router := NewRouter(healthHandler, panicHandler)
+	router := NewRouter(healthHandler, panicHandler, NewLearningHandler(&MockLearningStore{}))
 
 	req := httptest.NewRequest(http.MethodGet, "/api/lms/levels", nil)
 	req.Header.Set("X-User-ID", "user-123")
@@ -192,5 +192,36 @@ func TestRouter_RecoveryMiddleware(t *testing.T) {
 	}
 	if response.Error != "internal server error" {
 		t.Errorf("expected error 'internal server error', got '%s'", response.Error)
+	}
+}
+
+// TestRouter_LearningEndpoints_RequireAuth verifies the four pinned learning
+// routes are registered behind TrustedGatewayMiddleware: without the gateway's
+// trusted X-User-* headers every endpoint answers 401 (FR-009 wiring).
+func TestRouter_LearningEndpoints_RequireAuth(t *testing.T) {
+	router := NewRouter(
+		NewHealthHandler(nil),
+		NewLevelHandler(&MockLevelStore{}),
+		NewLearningHandler(&MockLearningStore{}),
+	)
+
+	calls := []struct {
+		name   string
+		method string
+		path   string
+	}{
+		{"units", http.MethodGet, "/api/learning/units"},
+		{"lesson", http.MethodGet, "/api/learning/lessons/a1-u1-l1"},
+		{"submit", http.MethodPost, "/api/learning/exercises/a1-u1-l1-e5/submit"},
+		{"complete", http.MethodPost, "/api/learning/lessons/a1-u1-l1/complete"},
+	}
+
+	for _, c := range calls {
+		t.Run(c.name, func(t *testing.T) {
+			req := httptest.NewRequest(c.method, c.path, nil)
+			rr := httptest.NewRecorder()
+			router.ServeHTTP(rr, req)
+			AssertStatus(t, rr, http.StatusUnauthorized)
+		})
 	}
 }

@@ -45,12 +45,14 @@ func main() {
 	// initializing layers
 	//store
 	levelStore := store.NewLevelStore(db)
+	learningStore := store.NewLearningStore(db)
 	//service
 	//transport
 	healthHandler := transport.NewHealthHandler(db)
 	levelHandler := transport.NewLevelHandler(levelStore)
+	learningHandler := transport.NewLearningHandler(learningStore)
 	//router
-	router := transport.NewRouter(healthHandler, levelHandler)
+	router := transport.NewRouter(healthHandler, levelHandler, learningHandler)
 
 	addr := cfg.Host + ":" + cfg.Port
 	srv := &http.Server{

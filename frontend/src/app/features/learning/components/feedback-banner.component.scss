@@ -1,0 +1,26 @@
+// Feedback panel. Only the entrance animation remains here: Angular scopes
+// @keyframes names per component, so the animation declaration must live in
+// this stylesheet to resolve. The motion is decorative and is disabled under
+// prefers-reduced-motion (FR-018, FR-021). All other styling is Tailwind
+// utilities in the template.
+
+@keyframes feedback-slide-up {
+  from {
+    transform: translateY(0.75rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.feedback-banner {
+  animation: feedback-slide-up 240ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feedback-banner {
+    animation: none;
+  }
+}

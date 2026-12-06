@@ -254,14 +254,15 @@ func TestRunMigrations_SchemaMigrationsTable(t *testing.T) {
 		t.Fatalf("RunMigrations failed: %v", err)
 	}
 
-	// Verify schema_migrations table exists and has the migration record
-	var version string
-	err = db.QueryRowContext(ctx, "SELECT version FROM schema_migrations").Scan(&version)
+	// Verify schema_migrations table exists and tracks the base migration
+	var baseCount int
+	err = db.QueryRowContext(ctx,
+		"SELECT COUNT(*) FROM schema_migrations WHERE version = '001_init_levels.sql'").Scan(&baseCount)
 	if err != nil {
-		t.Fatalf("schema_migrations table not found: %v", err)
+		t.Fatalf("failed to query migration records: %v", err)
 	}
-	if version != "001_init_levels.sql" {
-		t.Errorf("expected version '001_init_levels.sql', got '%s'", version)
+	if baseCount != 1 {
+		t.Errorf("expected 1 record for '001_init_levels.sql', got %d", baseCount)
 	}
 }
 

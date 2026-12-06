@@ -192,8 +192,8 @@ func TestRunMigrations_AppliesMigrationOnce(t *testing.T) {
 	if err != nil {
 		t.Fatalf("failed to count migrations: %v", err)
 	}
-	if count != 1 {
-		t.Errorf("expected 1 migration applied, got %d", count)
+	if count != 3 {
+		t.Errorf("expected 3 migrations applied, got %d", count)
 	}
 
 	// Run migrations second time
@@ -201,13 +201,13 @@ func TestRunMigrations_AppliesMigrationOnce(t *testing.T) {
 		t.Fatalf("second RunMigrations failed: %v", err)
 	}
 
-	// Count should still be 1
+	// Count should still be 3
 	err = db.QueryRowContext(ctx, "SELECT COUNT(*) FROM schema_migrations").Scan(&count)
 	if err != nil {
 		t.Fatalf("failed to count migrations after second run: %v", err)
 	}
-	if count != 1 {
-		t.Errorf("expected 1 migration after second run, got %d", count)
+	if count != 3 {
+		t.Errorf("expected 3 migrations after second run, got %d", count)
 	}
 }
 

@@ -5,7 +5,7 @@ import (
 	"net/http"
 )
 
-func NewRouter(healthHandler *HealthHandler, levelHandler *LevelHandler) http.Handler {
+func NewRouter(healthHandler *HealthHandler, levelHandler *LevelHandler, learningHandler *LearningHandler) http.Handler {
 	mux := http.NewServeMux()
 
 	// monitoring intern
@@ -13,6 +13,13 @@ func NewRouter(healthHandler *HealthHandler, levelHandler *LevelHandler) http.Ha
 
 	// Endpoints protect pedagogy by headers from gateway
 	mux.Handle("GET /api/lms/levels", TrustedGatewayMiddleware(http.HandlerFunc(levelHandler.GetLevels)))
+
+	// CEFR A1 learning module (pinned paths, contracts/api.md). Identity comes
+	// from the gateway's trusted X-User-* headers only (FR-009).
+	mux.Handle("GET /api/learning/units", TrustedGatewayMiddleware(http.HandlerFunc(learningHandler.ListUnits)))
+	mux.Handle("GET /api/learning/lessons/{lessonId}", TrustedGatewayMiddleware(http.HandlerFunc(learningHandler.GetLesson)))
+	mux.Handle("POST /api/learning/exercises/{exerciseId}/submit", TrustedGatewayMiddleware(http.HandlerFunc(learningHandler.SubmitAttempt)))
+	mux.Handle("POST /api/learning/lessons/{lessonId}/complete", TrustedGatewayMiddleware(http.HandlerFunc(learningHandler.CompleteLesson)))
 
 	return recoveryMiddleware(mux)
 }

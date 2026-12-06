@@ -30,6 +30,9 @@ func NewRouter(
 	// Reverse proxy auth to lsm-core
 	mux.Handle("/api/lms/", requireAuth(lmsProxy))
 
+	// Learning module: same authenticated lms-core upstream, no path rewriting
+	mux.Handle("/api/learning/", requireAuth(lmsProxy))
+
 	return recoveryMiddleware(mux)
 }
 

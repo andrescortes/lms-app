@@ -1,0 +1,32 @@
+<section class="lesson-summary mx-auto my-6 max-w-[34rem] rounded-2xl border border-slate-200 bg-white p-6 text-center" aria-label="Lesson summary">
+  <h2 class="summary-title m-0 mb-1 text-2xl text-green-800">Lesson complete!</h2>
+  <p class="summary-sub m-0 mb-5 text-[0.9375rem] text-slate-600">Great work — here is how you did.</p>
+
+  <dl class="stats mb-6 grid grid-cols-[repeat(3,1fr)] gap-3">
+    <div class="stat rounded-xl border border-slate-200 bg-slate-50 px-2 py-3">
+      <dt class="m-0 mb-1 text-xs font-semibold uppercase tracking-[0.04em] text-slate-500">Accuracy</dt>
+      <dd class="m-0 text-[1.375rem] font-bold text-slate-900">{{ accuracyPercent() }}%</dd>
+    </div>
+    <div class="stat rounded-xl border border-slate-200 bg-slate-50 px-2 py-3">
+      <dt class="m-0 mb-1 text-xs font-semibold uppercase tracking-[0.04em] text-slate-500">XP earned</dt>
+      <dd class="m-0 text-[1.375rem] font-bold text-slate-900">{{ xpEarned() }}</dd>
+    </div>
+    <div class="stat rounded-xl border border-slate-200 bg-slate-50 px-2 py-3">
+      <dt class="m-0 mb-1 text-xs font-semibold uppercase tracking-[0.04em] text-slate-500">Best streak</dt>
+      <dd class="m-0 text-[1.375rem] font-bold text-slate-900">{{ bestStreak() }}</dd>
+    </div>
+  </dl>
+
+  <button
+    type="button"
+    mat-flat-button
+    color="primary"
+    class="next-btn h-11! rounded-xl! px-6! text-base! font-semibold! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+    (click)="continueToNext.emit()"
+  >
+    <span class="inline-flex items-center gap-2">
+      <span>Continue to next lesson</span>
+      <app-lucide-icon name="arrow" [size]="18"></app-lucide-icon>
+    </span>
+  </button>
+</section>

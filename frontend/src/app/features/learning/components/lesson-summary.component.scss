@@ -1,0 +1,26 @@
+// Celebration summary. The confetti itself is canvas-driven; the only CSS
+// motion here is the panel entrance, which stays in this stylesheet because
+// Angular scopes @keyframes names per component. It is disabled under
+// prefers-reduced-motion. All other styling is Tailwind utilities in the
+// template.
+
+@keyframes summary-pop {
+  from {
+    transform: scale(0.97);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.lesson-summary {
+  animation: summary-pop 240ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lesson-summary {
+    animation: none;
+  }
+}

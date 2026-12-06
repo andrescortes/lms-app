@@ -1,0 +1,94 @@
+<section class="guess-game" aria-label="Word puzzle">
+  <div class="clue-row mb-3 flex items-center justify-between gap-3">
+    <p class="clue m-0 text-base font-semibold text-slate-900">{{ clue() }}</p>
+    <app-speak-button [text]="clue()"></app-speak-button>
+  </div>
+
+  <!-- Letter slots: one per typed letter plus the empty cursor slot. -->
+  <div
+    class="letter-row mb-3 flex flex-wrap gap-2"
+    role="group"
+    aria-live="polite"
+    [attr.aria-label]="'Your answer: ' + (typed().join('') || 'empty')"
+  >
+    @for (letter of typed(); track $index) {
+      <span class="letter-slot letter-slot--filled inline-flex h-11 w-10 items-center justify-center rounded-lg border-2 border-slate-400 bg-white text-xl font-bold uppercase text-slate-900">{{ letter }}</span>
+    }
+    <span class="letter-slot letter-slot--cursor inline-flex h-11 w-10 items-center justify-center rounded-lg border-2 border-slate-400 bg-white text-xl font-bold uppercase text-slate-900 [&.letter-slot--cursor]:border-dashed [&.letter-slot--cursor]:border-slate-300" aria-hidden="true"></span>
+  </div>
+
+  <!-- Hint lines are inserted dynamically; wrap them so screen readers announce
+       the progressive hints (FR-017) without restructuring the layout. -->
+  <div aria-live="polite">
+    @if (revealedLetter(); as first) {
+      <p class="hint-line hint-line--letter m-0 mb-2 text-[0.9375rem] text-slate-700">
+        First letter: <strong class="hint-letter text-blue-700">{{ first }}</strong>
+      </p>
+    }
+    @if (revealedTip(); as tip) {
+      <p class="hint-line hint-line--tip m-0 mb-2 text-[0.9375rem] text-slate-700">{{ tip }}</p>
+    }
+  </div>
+
+  <!-- On-screen letter keyboard. -->
+  <div class="letter-keys my-3 flex flex-wrap gap-1.5 rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 p-3" role="group" aria-label="On-screen letter keyboard">
+    @for (letter of letters; track letter) {
+      <button
+        type="button"
+        class="key inline-flex min-h-9 min-w-9 cursor-pointer items-center justify-center rounded-lg border border-slate-400 bg-white px-2 py-1 text-[0.9375rem] font-semibold text-slate-900 transition-[background-color] duration-[120ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] motion-reduce:transition-none enabled:hover:bg-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-default disabled:text-slate-300"
+        [disabled]="locked()"
+        [attr.aria-label]="'Letter ' + letter"
+        (click)="addLetter(letter)"
+      >
+        {{ letter }}
+      </button>
+    }
+    <button
+      type="button"
+      class="key key--util inline-flex min-h-9 min-w-9 cursor-pointer items-center justify-center rounded-lg border border-slate-400 bg-white px-2 py-1 text-[0.9375rem] font-semibold text-slate-900 transition-[background-color] duration-[120ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] motion-reduce:transition-none enabled:hover:bg-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-default disabled:text-slate-300 [&.key--util]:min-w-11"
+      [disabled]="locked() || typed().length === 0"
+      aria-label="Delete last letter"
+      (click)="backspace()"
+    >
+      &#9003;
+    </button>
+    <button
+      type="button"
+      class="key key--util inline-flex min-h-9 min-w-9 cursor-pointer items-center justify-center rounded-lg border border-slate-400 bg-white px-2 py-1 text-[0.9375rem] font-semibold text-slate-900 transition-[background-color] duration-[120ms] ease-[cubic-bezier(0.25,0.1,0.25,1)] motion-reduce:transition-none enabled:hover:bg-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:cursor-default disabled:text-slate-300 [&.key--util]:min-w-11"
+      [disabled]="locked() || typed().length === 0"
+      (click)="clearLetters()"
+    >
+      Clear
+    </button>
+  </div>
+
+  <div class="game-actions flex gap-2">
+    <button
+      type="button"
+      mat-stroked-button
+      class="hint-btn h-11! rounded-xl! border-amber-600! bg-amber-50! px-4! text-[0.9375rem]! font-semibold! text-amber-800! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 disabled:border-slate-200! disabled:bg-slate-50! disabled:text-slate-400!"
+      [disabled]="locked() || hintsExhausted()"
+      (click)="requestHint()"
+    >
+      <span class="inline-flex items-center gap-1.5">
+        <app-lucide-icon name="hint" [size]="16"></app-lucide-icon>
+        <span>{{ hintsExhausted() ? 'No hints left' : 'Hint' }}</span>
+      </span>
+    </button>
+    <button
+      type="button"
+      mat-flat-button
+      color="primary"
+      class="check-btn h-11! rounded-xl! px-5! text-base! font-semibold! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+      [disabled]="!canSubmit()"
+      (click)="check()"
+    >
+      <span class="inline-flex items-center gap-2">
+        <app-lucide-icon name="check" [size]="18"></app-lucide-icon>
+        <span>Check answer</span>
+      </span>
+    </button>
+  </div>
+
+  <p class="sr-only" role="status" aria-live="polite">{{ announcement() }}</p>
+</section>

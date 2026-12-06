@@ -26,6 +26,20 @@ export const routes: Routes = [
       import('./features/dashboard/dashboard.component').then((m) => m.DashboardComponent),
   },
   {
+    // Lazy, sign-in-protected lesson player (FR-011, US1 player half).
+    path: 'learning/:lessonId',
+    canActivate: [authGuard],
+    loadComponent: () =>
+      import('./features/learning/lesson-player.component').then((m) => m.LessonPlayerComponent),
+  },
+  {
+    // Lazy, sign-in-protected A1 learning catalog (FR-011, US2).
+    path: 'learning',
+    canActivate: [authGuard],
+    loadComponent: () =>
+      import('./features/learning/learning-catalog.component').then((m) => m.LearningCatalogComponent),
+  },
+  {
     path: '**',
     redirectTo: 'dashboard',
   },

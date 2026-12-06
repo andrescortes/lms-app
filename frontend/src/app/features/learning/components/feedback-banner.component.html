@@ -1,0 +1,43 @@
+<section
+  class="feedback-banner mt-4 rounded-xl border-2 p-4 [&.feedback-banner--correct]:border-green-600 [&.feedback-banner--correct]:bg-green-50 [&.feedback-banner--incorrect]:border-amber-600 [&.feedback-banner--incorrect]:bg-amber-50"
+  [class.feedback-banner--correct]="result().correct"
+  [class.feedback-banner--incorrect]="!result().correct"
+  role="status"
+  aria-live="polite"
+  aria-label="Answer feedback"
+>
+  <p class="verdict m-0 mb-2 flex items-center gap-2 text-[1.0625rem] font-bold [.feedback-banner--correct_&]:text-green-800 [.feedback-banner--incorrect_&]:text-amber-800">
+    <app-lucide-icon [name]="result().correct ? 'check' : 'cross'" [size]="20"></app-lucide-icon>
+    <span>{{ result().correct ? 'Correct!' : 'Not quite — here is why:' }}</span>
+    @if (result().pointsEarned > 0) {
+      <span class="xp-chip ml-auto rounded-full bg-blue-700 px-2.5 py-0.5 text-[0.8125rem] font-bold text-white">+{{ result().pointsEarned }} XP</span>
+    }
+  </p>
+
+  <p class="explanation m-0 mb-2 text-[0.9375rem] text-slate-800">{{ result().explanation }}</p>
+
+  @if (!result().correct && answerText(); as answer) {
+    <p class="correct-answer m-0 mb-2 text-[0.9375rem] text-slate-800">
+      Correct answer: <strong class="[.feedback-banner--incorrect_&]:text-amber-800">{{ answer }}</strong>
+    </p>
+  }
+
+  <div class="banner-actions mt-3 flex flex-wrap items-center justify-between gap-3">
+    @if (answerText(); as answer) {
+      <app-speak-button [text]="answer"></app-speak-button>
+    }
+    <button
+      type="button"
+      mat-flat-button
+      color="primary"
+      class="continue-btn h-11! rounded-xl! px-5! text-base! font-semibold! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
+      #continueBtn
+      (click)="proceed.emit()"
+    >
+      <span class="inline-flex items-center gap-2">
+        <span>Continue</span>
+        <app-lucide-icon name="arrow" [size]="18"></app-lucide-icon>
+      </span>
+    </button>
+  </div>
+</section>
