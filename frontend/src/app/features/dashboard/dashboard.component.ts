@@ -5,7 +5,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { firstValueFrom } from 'rxjs';
-import { CEFRLevel } from '../../core/models/lms.model';
+import { CEFRLevel, Course, CourseDetail } from '../../core/models/lms.model';
 import { LmsApiService } from '../../core/services/lms-api.service';
 import { AuthStore } from '../../core/store/auth.store';
 
@@ -31,6 +31,13 @@ export class DashboardComponent implements OnInit {
   protected readonly isLoadingLevels = signal(true);
   protected readonly levelsError = signal<string | null>(null);
 
+  protected readonly courses = signal<Course[]>([]);
+  protected readonly courseDetail = signal<CourseDetail | null>(null);
+  protected readonly isLoadingCourses = signal(true);
+  protected readonly coursesError = signal<string | null>(null);
+
+  protected readonly pathUnits = computed(() => this.courseDetail()?.units ?? []);
+
   protected readonly unlockedCount = computed(
     () => this.levels().filter((lvl) => lvl.unlocked).length
   );
@@ -41,7 +48,7 @@ export class DashboardComponent implements OnInit {
   });
 
   async ngOnInit(): Promise<void> {
-    await this.loadLevels();
+    await Promise.all([this.loadLevels(), this.loadCourses()]);
   }
 
   protected async loadLevels(): Promise<void> {
@@ -55,6 +62,31 @@ export class DashboardComponent implements OnInit {
       this.levelsError.set('Unable to reach LMS Core service. Make sure backend services are running.');
     } finally {
       this.isLoadingLevels.set(false);
+    }
+  }
+
+  protected async loadCourses(): Promise<void> {
+    this.isLoadingCourses.set(true);
+    this.coursesError.set(null);
+
+    try {
+      const response = await firstValueFrom(this.lmsApi.getCourses());
+      this.courses.set(response?.courses ?? []);
+
+      const match =
+        this.courses().find((course) => course.cefr_level === this.authStore.currentLevel()) ??
+        this.courses()[0];
+
+      if (match) {
+        const detail = await firstValueFrom(this.lmsApi.getCourse(match.code));
+        this.courseDetail.set(detail?.course ?? null);
+      }
+    } catch {
+      this.coursesError.set(
+        'Unable to load your learning path. Make sure backend services are running.'
+      );
+    } finally {
+      this.isLoadingCourses.set(false);
     }
   }
 }
