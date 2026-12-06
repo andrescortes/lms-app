@@ -1,0 +1,1455 @@
+{
+  "workflow": "companion",
+  "specName": "CEFR A1 Learning Module — Unit 1 Subject Pronouns",
+  "branch": "feature/A1_Course",
+  "currentStep": "converge",
+  "status": "completed",
+  "history": [
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-06T12:53:51.769Z"
+    },
+    {
+      "step": "specify",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-06T12:56:54.324Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-06T12:56:57.065Z"
+    },
+    {
+      "step": "plan",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:14:30.810Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-06T13:15:40.842Z"
+    },
+    {
+      "step": "tasks",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:18:34.325Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-06T13:18:37.870Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T001",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:18:55.760Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T004",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:25:45.736Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T007",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:26:00.161Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T002",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:39:04.075Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T005",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:39:08.857Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T003",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:44:02.452Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T006",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:44:06.281Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T009",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:54:19.866Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T011",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:54:57.550Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T008",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:57:15.422Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T010",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:57:15.552Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T012",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:59:20.542Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T013",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:59:20.543Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T014",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T13:59:20.543Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T015",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:01:29.983Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T016",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:02:08.505Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T017",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:02:48.342Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T018",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:11:22.093Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T025",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:11:22.226Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T026",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:11:22.361Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T027",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:11:22.491Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T019",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:29:42.617Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T028",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:29:43.154Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T020",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:30:44.750Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T029",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:30:44.879Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T021",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:31:28.412Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T030",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:31:28.540Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T023",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:33:03.144Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T032",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:33:03.278Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T022",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:33:03.410Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T031",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:33:03.535Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T024",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:33:50.700Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T033",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:33:50.830Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T034",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:35:46.817Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T035",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:35:46.945Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T036",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:40:10.431Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T037",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:40:15.764Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T038",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:40:26.528Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T039",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:41:40.661Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T040",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:42:37.935Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T041",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:42:37.935Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T042",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:43:13.869Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T043",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:43:55.209Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T044",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:43:55.209Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T14:43:55.282Z"
+    },
+    {
+      "step": "converge",
+      "substep": null,
+      "kind": "start",
+      "by": "extension",
+      "at": "2026-12-06T14:50:56.625Z"
+    },
+    {
+      "step": "converge",
+      "substep": null,
+      "kind": "complete",
+      "by": "extension",
+      "at": "2026-12-06T14:53:07.389Z"
+    },
+    {
+      "step": "implement",
+      "substep": null,
+      "task": "T045",
+      "kind": "complete",
+      "by": "ai",
+      "at": "2026-12-06T15:25:32.525Z"
+    }
+  ],
+  "unattended": true,
+  "request": "\"Implement the fullstack CEFR Level A1 learning module starting with Unit 1: Subject Pronouns (I, You, He, She, It, We, They), including Database, Backend API, and an interactive pedagogical Angular 22 UI.\n\nFollow the existing architecture in `lms-app.md`, `ARCHITECTURE-LMS-APP.mmd`, and `docs/plan/`:\n\n1. DATABASE & SEEDING:\n- Create schema/migrations for `units` (cefr_level, order_index, title, description), `lessons` (unit_id, order_index, title, theory_content_json, xp_reward), `exercises` (lesson_id, order_index, type, prompt, payload_json, explanation, points), and `student_lesson_progress` + `exercise_submissions` (user_id, lesson_id, status, score, xp_earned, completed_at).\n- Support 3 interactive exercise types in `exercises.type`: `drag_drop_sentence`, `matching_puzzle`, and `guess_the_word` (plus `multiple_choice` as fallback).\n- Seed CEFR A1 Unit 1 ('Subject Pronouns') with 2 progressive lessons:\n  * Lesson 1: 'Singular Pronouns (I, You, He, She, It)' with visual theory cards (pronoun, Spanish meaning, usage rule, example sentence) and 6 mixed interactive exercises (2 drag-and-drop, 2 matching puzzles, 2 guess-the-word).\n  * Lesson 2: 'Plural Pronouns & Review (We, You, They)' with theory cards and 6 mixed interactive exercises.\n\n2. BACKEND API:\n- Expose REST endpoints aligned with existing backend conventions:\n  * `GET /api/learning/units?level=A1` -> returns A1 units with lessons and current student completion status.\n  * `GET /api/learning/lessons/{lessonId}` -> returns lesson theory content and ordered exercises (hiding direct answer keys where appropriate, or validating server-side).\n  * `POST /api/learning/exercises/{exerciseId}/submit` -> validates the student's answer payload, returns `{ correct: boolean, explanation: string, correctAnswer: unknown, pointsEarned: number }`, and persists the submission.\n  * `POST /api/learning/lessons/{lessonId}/complete` -> marks lesson as COMPLETED, calculates total XP, and returns updated progress summary.\n- Include unit/integration tests for answer validation across all 3 exercise types.\n\n3. FRONTEND (ANGULAR 22 INTERACTIVE PEDAGOGICAL UI):\n- Build a dedicated standalone feature under the A1 learning route with a reactive `LessonPlayerStore` powered by `@ngrx/signals` (tracking current step: `theory | practice | summary`, current exercise index, streak counter, hints used, XP earned, and computed progress percentage).\n- Create a `SpeechService` using browser `window.speechSynthesis` (`en-US`, adjustable slower rate 0.8x button for A1 beginners) so students can tap a speaker icon on any word or sentence.\n- Implement a 3-stage pedagogical lesson flow:\n  * Stage A (Micro-Theory): Interactive flashcards/slides introducing each Subject Pronoun with color-coded badges, Spanish translation toggle, example sentence, and audio playback before starting practice.\n  * Stage B (Interactive Practice Engine) with 3 reusable standalone game components:\n    1) `DragDropSentenceComponent` (`@angular/cdk/drag-drop`): Word bank chips that students drag (or tap on mobile/accessibility) into drop slots to build valid sentences or replace nouns with the right subject pronoun.\n    2) `MatchingPuzzleComponent` (`@angular/cdk/drag-drop` or interactive tile pairing): Split-board puzzle where students match subject clues (e.g., 'Maria', 'The dog', 'Carlos and I') to the correct pronoun tile (`She`, `It`, `We`) with visual snap animations and pair-lock feedback.\n    3) `GuessTheWordComponent`: Interactive letter-slot puzzle with a contextual fill-in-the-blank clue (e.g., '___ is my brother (Carlos)'), clickable letter keyboard/tiles, progressive 'Hint' button (reveals first letter or grammar tip), and audio cue.\n  * Feedback Banner: After each submission, slide up an immediate pedagogical feedback panel (green/amber) displaying the backend's grammar explanation, pronunciation button, and a 'Continue' button.\n  * Stage C (Celebration Summary): Trigger `canvas-confetti` upon lesson completion, showing accuracy %, XP earned, streak bonus, and a button to continue to the next A1 lesson.\n- Add unit tests for `LessonPlayerStore` and the answer-building logic of the 3 game components.\"",
+  "expectations": [
+    "Seeding A1 Units 2-6 or other CEFR levels",
+    "The courses table / Units-Lessons hierarchy beyond this unit and the earlier plan doc's table names",
+    "Multi-language content beyond English course with Spanish glosses",
+    "Lesson unlocking rules, leaderboards, accounts administration, offline mode, deployment/CI changes",
+    "Client-side grading or answer-key exposure to the browser"
+  ],
+  "context": [
+    "area: backend/lms-core/internal/store (migrations NNN_*.sql embedded via go:embed, RunMigrations in sqlite.go, NewSQLiteDB, store interface pattern in store.go)",
+    "area: backend/lms-core/internal/transport (router.go method patterns, writeJSON/writeError in response.go, TrustedGatewayMiddleware with X-User-* headers, testutil.go mock pattern)",
+    "area: backend/gateway-auth/internal/transport (proxies /api/lms/* behind JWT, strips+re-injects X-User-* headers, no path rewriting)",
+    "area: frontend/src/app (core/store/auth.store.ts @ngrx/signals pattern, core/services API pattern, app.routes.ts lazy loadComponent, features/* standalone components)",
+    "area: frontend/package.json (Angular 22.3, @ngrx/signals 22, canvas-confetti + lucide-angular already installed, Vitest via @angular/build:unit-test)",
+    "area: frontend/AGENTS.md (standalone-only new style, input()/output(), inject(), @Service, native control flow, no any, WCAG AA)",
+    "constraint: gateway only routes /api/auth/* and /api/lms/*; new /api/learning/* paths need a gateway proxy route to stay behind auth",
+    "constraint: constitution v1.0.0 requires vertical slices, server-side grading, explanatory feedback, en-US speech, strict TS, keyboard/touch a11y",
+    "constraint: docs/plan/a1-english-vertical-slices.md schema names (courses/user_lesson_progress/exercise_attempts) are superseded by the request's pinned table names"
+  ],
+  "coverage": {
+    "FR-001": {
+      "title": "Create, via forward-only migrations, the tables units, lessons, exercises, student_lesson_progress, and exercise_submissions",
+      "tasks": [
+        "T002"
+      ],
+      "tests": [
+        "backend/lms-core/internal/store/learning_store_test.go"
+      ]
+    },
+    "FR-002": {
+      "title": "Support exactly these exercise types: drag_drop_sentence, matching_puzzle, guess_the_word, multiple_choice (fallback)",
+      "tasks": [
+        "T002",
+        "T010"
+      ],
+      "tests": [
+        "backend/lms-core/internal/service/grading_test.go"
+      ]
+    },
+    "FR-003": {
+      "title": "Seed data contains CEFR A1 Unit 1 Subject Pronouns with two lessons and twelve exercises",
+      "tasks": [
+        "T009",
+        "T039"
+      ],
+      "tests": [
+        "backend/lms-core/internal/transport/lesson2_integration_test.go::GetLesson"
+      ]
+    },
+    "FR-004": {
+      "title": "GET /api/learning/units?level=A1 returns A1 units with lessons and completion status, requiring an authenticated student",
+      "tasks": [
+        "T015",
+        "T036"
+      ],
+      "tests": [
+        "backend/lms-core/internal/transport/integration_test.go::ListUnits + backend/gateway-auth/internal/transport/router_learning_test.go"
+      ]
+    },
+    "FR-005": {
+      "title": "GET /api/learning/lessons/{lessonId} returns theory and exercises in order with answer keys stripped",
+      "tasks": [
+        "T015"
+      ],
+      "tests": [
+        "backend/lms-core/internal/transport/integration_test.go (raw-body key-leak grep)"
+      ]
+    },
+    "FR-006": {
+      "title": "POST /api/learning/exercises/{exerciseId}/submit validates server-side, persists, returns {correct, explanation, correctAnswer, pointsEarned}",
+      "tasks": [
+        "T015"
+      ],
+      "tests": [
+        "backend/lms-core/internal/transport/lesson2_integration_test.go::submissions"
+      ]
+    },
+    "FR-007": {
+      "title": "Server-side validation handles all four exercise types",
+      "tasks": [
+        "T010",
+        "T015"
+      ],
+      "tests": [
+        "backend/lms-core/internal/service/grading_test.go (all four types + seeded pinned answers)"
+      ]
+    },
+    "FR-008": {
+      "title": "POST /api/learning/lessons/{lessonId}/complete marks COMPLETED, computes total XP, idempotent",
+      "tasks": [
+        "T015"
+      ],
+      "tests": [
+        "backend/lms-core/internal/transport/integration_test.go::CompleteLesson_Idempotent"
+      ]
+    },
+    "FR-009": {
+      "title": "All learning endpoints sit behind the existing gateway authentication boundary",
+      "tasks": [
+        "T004",
+        "T015"
+      ],
+      "tests": [
+        "backend/gateway-auth/internal/transport/router_learning_test.go (401 unauth",
+        "path intact when authed)"
+      ]
+    },
+    "FR-010": {
+      "title": "Backend ships unit tests for grading across all four types and integration tests through the real router including error cases",
+      "tasks": [
+        "T010",
+        "T017",
+        "T039"
+      ],
+      "tests": [
+        "backend/lms-core/internal/service/grading_test.go + transport integration suites (409/400/404)"
+      ]
+    },
+    "FR-011": {
+      "title": "Frontend adds a lazy-loaded, sign-in-protected standalone learning feature route",
+      "tasks": [
+        "T035",
+        "T038"
+      ],
+      "assumes": "route table itself (lazy loadComponent + authGuard wiring) has no test; both target components are tested"
+    },
+    "FR-012": {
+      "title": "Frontend provides LessonPlayerStore on @ngrx/signals tracking step, index, streak, hints, XP, progress",
+      "tasks": [
+        "T018",
+        "T025"
+      ],
+      "tests": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts"
+      ]
+    },
+    "FR-013": {
+      "title": "Frontend provides SpeechService using speechSynthesis with en-US voice, 0.8x slower rate, graceful degradation",
+      "tasks": [
+        "T007",
+        "T040",
+        "T041"
+      ],
+      "tests": [
+        "frontend/src/app/core/services/speech.service.spec.ts + speak-button.component.spec.ts"
+      ]
+    },
+    "FR-014": {
+      "title": "Stage A renders interactive flashcards per pronoun, completable before practice",
+      "tasks": [
+        "T022",
+        "T031"
+      ],
+      "tests": [
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts"
+      ]
+    },
+    "FR-015": {
+      "title": "DragDropSentenceComponent lets students build sentences by dragging or tap-to-place",
+      "tasks": [
+        "T019",
+        "T028"
+      ],
+      "tests": [
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts"
+      ]
+    },
+    "FR-016": {
+      "title": "MatchingPuzzleComponent pairs subject clues with pronoun tiles with snap/lock feedback",
+      "tasks": [
+        "T020",
+        "T029"
+      ],
+      "tests": [
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts"
+      ]
+    },
+    "FR-017": {
+      "title": "GuessTheWordComponent presents a letter-slot puzzle with progressive hints and audio cue",
+      "tasks": [
+        "T021",
+        "T030"
+      ],
+      "tests": [
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts"
+      ]
+    },
+    "FR-018": {
+      "title": "After each submission a feedback panel slides up with explanation, correct answer, pronunciation, Continue",
+      "tasks": [
+        "T023",
+        "T032"
+      ],
+      "tests": [
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts"
+      ]
+    },
+    "FR-019": {
+      "title": "Stage C fires canvas-confetti and shows accuracy, XP, best streak, continue button",
+      "tasks": [
+        "T024",
+        "T033"
+      ],
+      "tests": [
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ]
+    },
+    "FR-020": {
+      "title": "Frontend ships unit tests for LessonPlayerStore and the three game components' answer-building logic",
+      "tasks": [
+        "T018",
+        "T019",
+        "T020",
+        "T021"
+      ],
+      "tests": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts + three game specs (emitted answer shapes)"
+      ]
+    },
+    "FR-021": {
+      "title": "All games fully operable by keyboard and touch with focus management, ARIA live feedback, reduced-motion respect",
+      "tasks": [
+        "T042",
+        "T019",
+        "T020",
+        "T021",
+        "T023"
+      ],
+      "tests": [
+        "game specs (keyboard paths",
+        "live regions) + lesson-player.store.spec.ts"
+      ]
+    },
+    "FR-022": {
+      "title": "All new code strictly typed, layered, and following the constitution's frontend standards",
+      "tasks": [
+        "T044"
+      ],
+      "tests": [
+        "grep audit: no any",
+        "no new deps",
+        "style rules",
+        "gateway boundary diff review"
+      ]
+    }
+  },
+  "classification": {
+    "projectedFiles": 40,
+    "projectedTasks": 28,
+    "scopeSignal": "larger",
+    "verdict": "oversized"
+  },
+  "intent": "Ship a playable CEFR A1 Subject Pronouns learning module (DB + API + Angular UI) as one vertical slice",
+  "size": "oversized",
+  "planBlocks": [
+    "calls",
+    "states",
+    "screens"
+  ],
+  "planBlocksPicked": [
+    "calls",
+    "states",
+    "screens"
+  ],
+  "verified": [
+    {
+      "what": "plan blocks check out",
+      "command": "python3 .specify/extensions/companion/scripts/check_plan.py --feature-dir specs/001-a1-subject-pronouns --strict",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 0.0,
+      "result": "[plan-check] plan.md: 3 call paths, 13 lines, 2 screens, 12 parts, 2 state blocks (7 states) ·   WARNING plan.md:129  screen `catalog` is not shown by any state: end the state it belongs to with `shows catalog`, or leave it if it belongs to none (screen-not-shown) ·   0 error(s), 1 warning(s)"
+    },
+    {
+      "what": "Independent requirements check (FRs + diff vs 7d6cc29 + conventions only, no plan/tasks)",
+      "result": "22/22 FRs met, 6/6 SCs met, all Verbatim Constraints present; one gap found and closed: FR-009 gateway boundary had no test, worker added gateway-auth router_learning_test.go (3 subtests, pass, no implementation changes)"
+    },
+    {
+      "what": "Accessibility audit (US5, T042) over the four game/banner surfaces",
+      "result": "keyboard operability, focus management, ARIA live regions verified; two gaps fixed in guess-the-word (letter-row aria-live + hint live-region wrapper); 50 tests + tsc green after fix"
+    },
+    {
+      "what": "FR-022 change-level audit",
+      "result": "no any in new code, no new npm/Go deps, no standalone:true/OnPush/CommonModule/ngClass/ngStyle/template control flow, @Service on both new services, no constructor injection, gateway trust boundary intact (single mux.Handle line, no path rewriting)"
+    },
+    {
+      "what": "lms-core backend suite (unit + store + handler + integration)",
+      "command": "cd backend/lms-core && go test ./...",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 0.3,
+      "result": "ok  \tlms-app/backend/lms-core/internal/service\t(cached) · ok  \tlms-app/backend/lms-core/internal/store\t(cached) · ok  \tlms-app/backend/lms-core/internal/transport\t(cached)",
+      "commit": "7d6cc29",
+      "tree": "0798c978f140db8e1f24c86260a26ed31a2b73f4"
+    },
+    {
+      "what": "gateway-auth backend suite (incl. new learning route test)",
+      "command": "cd backend/gateway-auth && go test ./...",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 0.2,
+      "result": "ok  \tlms-app/backend/gateway-auth/internal/service\t(cached) · ok  \tlms-app/backend/gateway-auth/internal/store\t(cached) · ok  \tlms-app/backend/gateway-auth/internal/transport\t(cached)",
+      "commit": "7d6cc29",
+      "tree": "0798c978f140db8e1f24c86260a26ed31a2b73f4"
+    },
+    {
+      "what": "frontend type check",
+      "command": "cd frontend && npx tsc -p tsconfig.app.json --noEmit",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 1.1,
+      "result": "no output",
+      "commit": "7d6cc29",
+      "tree": "b10ad2f6eddf4c6e11436deae73c6131d60ca744"
+    },
+    {
+      "what": "frontend unit suite",
+      "command": "cd frontend && pnpm exec ng test --watch=false",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 3.6,
+      "result": "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m84 passed\u001b[39m\u001b[22m\u001b[90m (84)\u001b[39m · \u001b[2m   Start at \u001b[22m 09:50:21 · \u001b[2m   Duration \u001b[22m 1.43s\u001b[2m (environment 69%, setup 15%, tests 9%, import 5%, transform 2%)\u001b[22m",
+      "commit": "7d6cc29",
+      "tree": "b10ad2f6eddf4c6e11436deae73c6131d60ca744"
+    },
+    {
+      "what": "frontend production build (SC-006 budget)",
+      "command": "cd frontend && pnpm build",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 2.8,
+      "result": "Application bundle generation complete. [2.167 seconds] - 2026-12-06T14:50:25.707Z · Output location: C:\\Users\\dev\\Documents\\projects\\lms-app\\frontend\\dist\\lms-web · $ ng build",
+      "commit": "7d6cc29",
+      "tree": "b10ad2f6eddf4c6e11436deae73c6131d60ca744"
+    },
+    {
+      "what": "frontend unit suite (post-T045 migration)",
+      "command": "cd frontend && pnpm exec ng test --watch=false",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 3.6,
+      "result": "\u001b[2m      Tests \u001b[22m \u001b[1m\u001b[32m84 passed\u001b[39m\u001b[22m\u001b[90m (84)\u001b[39m · \u001b[2m   Start at \u001b[22m 10:27:14 · \u001b[2m   Duration \u001b[22m 1.54s\u001b[2m (environment 66%, tests 12%, setup 11%, import 8%, transform 3%)\u001b[22m",
+      "commit": "7d6cc29",
+      "tree": "8c2af4567ddf8270286f19b16620cbb45b5932cd"
+    },
+    {
+      "what": "frontend type check (post-T045)",
+      "command": "cd frontend && npx tsc -p tsconfig.app.json --noEmit",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 1.3,
+      "result": "no output",
+      "commit": "7d6cc29",
+      "tree": "8c2af4567ddf8270286f19b16620cbb45b5932cd"
+    },
+    {
+      "what": "frontend production build (post-T045, SC-006)",
+      "command": "cd frontend && pnpm build",
+      "source": "derived",
+      "exitCode": 0,
+      "durationSeconds": 2.8,
+      "result": "Application bundle generation complete. [2.188 seconds] - 2026-12-06T15:27:20.464Z · Output location: C:\\Users\\dev\\Documents\\projects\\lms-app\\frontend\\dist\\lms-web · $ ng build",
+      "commit": "7d6cc29",
+      "tree": "8c2af4567ddf8270286f19b16620cbb45b5932cd"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "lms-core serves literal /api/learning/* and gateway-auth adds one mux.Handle line reusing the existing lmsProxy",
+      "why": "proxy does no path rewriting and AuthMiddleware plus X-User-* header re-injection already provide the trust boundary",
+      "rejected": "renaming to /api/lms/learning/* (breaks pinned endpoints) or a second proxy instance",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "camelCase JSON for all new learning endpoints",
+      "why": "the request pins correct/explanation/correctAnswer/pointsEarned verbatim",
+      "rejected": "snake_case (violates pinned contract) or mixed casing per field",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "plain TEXT user_id with no FK; TEXT slug PKs for seeded content; UNIQUE(user_id, lesson_id) and UNIQUE(user_id, exercise_id)",
+      "why": "users live in a separate gateway-auth DB while lms-core runs foreign_keys(ON); slugs stay stable across re-seeds",
+      "rejected": "shared DB or integer ids (no precedent, unstable)",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "grading in a new internal/service package as pure per-type functions",
+      "why": "constitution requires domain/service separation; pure functions unit-test without mocks",
+      "rejected": "grading in handler or store (layer violations)",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "handler-side 403 role check for non-students; ?level validated A1-C2 defaulting to trusted level",
+      "why": "FR-004 requires an authenticated student and no existing enforcement point covers it",
+      "rejected": "gateway middleware role check (affects all routes) or ignoring roles",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "port a minimal decodeJSON into lms-core transport; submit envelope uses json.RawMessage for answer",
+      "why": "lms-core has no decoder and heterogeneous per-type payloads cannot live in strict structs",
+      "rejected": "gateway decoder verbatim with global DisallowUnknownFields (loses the pedagogical 400 path)",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "append-only submissions with store-level duplicate check (409) and transactional idempotent completion",
+      "why": "keeps append-only guarantee, one graded submission policy, and single XP award",
+      "rejected": "last-write-wins or DB triggers",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "standalone LucideIconComponent with inline lucide SVG path data instead of the installed lucide-angular package",
+      "why": "lucide-angular@1.0.0 is NgModule-based with peers Angular 13-21 and non-standalone icons, unusable under the constitution's Angular 22 standalone-only rule",
+      "rejected": "LucideAngularModule.pick() (prohibited), mat-icon alone (not lucide), package upgrade (no verified Angular 22 release, no-new-deps rule)",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "two flat lazy routes (learning, learning/:lessonId) inserted before the catch-all, new code following frontend/AGENTS.md",
+      "why": "flat router has no loadChildren precedent and the wildcard ordering trap is real; AGENTS.md supersedes legacy decorators",
+      "rejected": "nested loadChildren shell or mirroring legacy standalone:true/OnPush",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    },
+    {
+      "decision": "update migration-count assertions in sqlite_test.go, migration_rollback_test.go, level_store_test.go for the two new migrations",
+      "why": "new 002/003 migrations break existing exact-count assertions; test code is not an immutable migration",
+      "rejected": "leaving them failing or skipping migration tests",
+      "by": "agent",
+      "at": "2026-12-06T13:14:30.362Z"
+    }
+  ],
+  "step_summaries": {
+    "specify": {
+      "summary": "Full oversized plan: 40-file vertical slice across lms-core, gateway-auth, and the Angular app, with 16 research decisions, data model, and API+UI contracts",
+      "key_finding": "The installed lucide-angular@1.0.0 cannot satisfy the constitution's standalone-only rule (NgModule-based, peers Angular 13-21), requiring a justified inline-SVG deviation"
+    },
+    "tasks": {
+      "summary": "44 tasks in 8 phases: Setup, Foundational (whole backend + shared frontend plumbing, 6 waves), US1 player (7 test + 10 impl tasks), US2 catalog, US3 Lesson 2 proof, US4 speech tests, US5 a11y audit, Polish validation"
+    },
+    "implement": {
+      "summary": "A1 Unit 1 Subject Pronouns learning module shipped end to end: SQLite schema + idempotent seed (2 lessons, 12 exercises), Go API with 4 pinned endpoints and server-side grading (pure graders, append-only submissions, idempotent completion), Angular UI with catalog + three-stage player (theory gate, drag-drop/matching/guess games, feedback banner, confetti summary), speech synthesis with graceful degradation; 44/44 tasks closed, all suites green, independent requirements check clean. Risk: CDK drag-gesture wiring and prefers-reduced-motion CSS are behaviors no test runner would catch (tap/keyboard paths and the confetti JS skip are tested instead).",
+      "key_finding": "Requirements check found and closed one real gap (FR-009 gateway boundary untested) and flagged one unrecorded constitution deviation (Tailwind/Material vs hand-rolled SCSS) recorded as a concern."
+    }
+  },
+  "approach": "Two new lms-core migrations (schema + A1 Unit 1 seed) back four camelCase /api/learning endpoints graded by a pure service package, exposed through one new authenticated gateway proxy route; the Angular app gains a catalog route and a signals-driven lesson player with three CDK/tap game components, speech synthesis, and a confetti summary.",
+  "concerns": [
+    {
+      "note": "check_plan warning left open: screen `catalog` is not shown by any state block (the two state blocks cover the lesson player and persisted progress lifecycles; the catalog screen belongs to neither) — cosmetic, no action needed",
+      "step": "plan"
+    },
+    {
+      "note": "New learning UI ships hand-rolled SCSS + inline-SVG icons instead of the constitution-mandated Tailwind + Angular Material; baseline components are Tailwind-first (dashboard alone uses 42 utility classes + mat-icon). Plan Complexity Tracking records only the lucide deviation (justified: lucide-angular@1.0.0 is NgModule-based, peers Angular 13-21); the Tailwind/Material deviation was NOT recorded and the plan compliance table claims it PASSes. Recorded as an open concern instead of refactoring 10 components late in the run.",
+      "step": "implement"
+    },
+    {
+      "note": "LessonPlayerComponent shell ships without a spec: payload narrowing, per-exercise keyed rebuild, and step rail are untested (the components it renders are tested). Minor gap, not an FR failure.",
+      "step": "implement"
+    },
+    {
+      "note": "CDK drag gestures are not simulated in tests (tap-to-place and keyboard paths are); prefers-reduced-motion CSS media queries are not exercisable in the jsdom runner (the confetti JS skip is tested). Behaviors no test would catch.",
+      "step": "implement"
+    },
+    {
+      "note": "Lowered the bar: focused test at `.agents/skills/ui-ux-pro-max/scripts/core.py:467`, no reason given",
+      "step": "implement",
+      "source": "scan",
+      "file": ".agents/skills/ui-ux-pro-max/scripts/core.py",
+      "line": 467
+    },
+    {
+      "note": "Lowered the bar: focused test at `.agents/skills/ui-ux-pro-max/scripts/core.py:565`, no reason given",
+      "step": "implement",
+      "source": "scan",
+      "file": ".agents/skills/ui-ux-pro-max/scripts/core.py",
+      "line": 565
+    },
+    {
+      "note": "Lowered the bar: focused test at `.agents/skills/ui-ux-pro-max/scripts/tests/test_core.py:69`, no reason given",
+      "step": "implement",
+      "source": "scan",
+      "file": ".agents/skills/ui-ux-pro-max/scripts/tests/test_core.py",
+      "line": 69
+    }
+  ],
+  "currentTask": null,
+  "task_summaries": {
+    "T001": {
+      "status": "DONE",
+      "did": "Baseline green: go test passes in lms-core and gateway-auth; pnpm test 4/4 and build pass in frontend",
+      "files": [
+        "(none)"
+      ]
+    },
+    "T004": {
+      "status": "DONE",
+      "did": "Wave 1: schema migration, Go+TS learning models, gateway /api/learning/ proxy route, decodeJSON helper, SpeechService",
+      "files": [
+        "backend/lms-core/internal/store/migrations/002_learning_schema.sql",
+        "backend/lms-core/internal/model/learning.go",
+        "backend/lms-core/internal/transport/response.go",
+        "backend/gateway-auth/internal/transport/router.go",
+        "frontend/src/app/core/models/learning.model.ts",
+        "frontend/src/app/core/services/speech.service.ts"
+      ],
+      "wave": "T002-T007"
+    },
+    "T007": {
+      "status": "DONE",
+      "did": "Wave 1: schema migration, Go+TS learning models, gateway /api/learning/ proxy route, decodeJSON helper, SpeechService",
+      "files": [
+        "backend/lms-core/internal/store/migrations/002_learning_schema.sql",
+        "backend/lms-core/internal/model/learning.go",
+        "backend/lms-core/internal/transport/response.go",
+        "backend/gateway-auth/internal/transport/router.go",
+        "frontend/src/app/core/models/learning.model.ts",
+        "frontend/src/app/core/services/speech.service.ts"
+      ],
+      "wave": "T002-T007"
+    },
+    "T002": {
+      "status": "DONE",
+      "did": "Wave 1: schema migration, Go+TS learning models, gateway /api/learning/ proxy route, decodeJSON helper, SpeechService",
+      "files": [
+        "backend/lms-core/internal/store/migrations/002_learning_schema.sql",
+        "backend/lms-core/internal/model/learning.go",
+        "backend/lms-core/internal/transport/response.go",
+        "backend/gateway-auth/internal/transport/router.go",
+        "frontend/src/app/core/models/learning.model.ts",
+        "frontend/src/app/core/services/speech.service.ts"
+      ],
+      "wave": "T002-T007"
+    },
+    "T005": {
+      "status": "DONE",
+      "did": "Wave 1: schema migration, Go+TS learning models, gateway /api/learning/ proxy route, decodeJSON helper, SpeechService",
+      "files": [
+        "backend/lms-core/internal/store/migrations/002_learning_schema.sql",
+        "backend/lms-core/internal/model/learning.go",
+        "backend/lms-core/internal/transport/response.go",
+        "backend/gateway-auth/internal/transport/router.go",
+        "frontend/src/app/core/models/learning.model.ts",
+        "frontend/src/app/core/services/speech.service.ts"
+      ],
+      "wave": "T002-T007"
+    },
+    "T003": {
+      "status": "DONE",
+      "did": "Wave 1: schema migration, Go+TS learning models, gateway /api/learning/ proxy route, decodeJSON helper, SpeechService",
+      "files": [
+        "backend/lms-core/internal/store/migrations/002_learning_schema.sql",
+        "backend/lms-core/internal/model/learning.go",
+        "backend/lms-core/internal/transport/response.go",
+        "backend/gateway-auth/internal/transport/router.go",
+        "frontend/src/app/core/models/learning.model.ts",
+        "frontend/src/app/core/services/speech.service.ts"
+      ],
+      "wave": "T002-T007"
+    },
+    "T006": {
+      "status": "DONE",
+      "did": "Wave 1: schema migration, Go+TS learning models, gateway /api/learning/ proxy route, decodeJSON helper, SpeechService",
+      "files": [
+        "backend/lms-core/internal/store/migrations/002_learning_schema.sql",
+        "backend/lms-core/internal/model/learning.go",
+        "backend/lms-core/internal/transport/response.go",
+        "backend/gateway-auth/internal/transport/router.go",
+        "frontend/src/app/core/models/learning.model.ts",
+        "frontend/src/app/core/services/speech.service.ts"
+      ],
+      "wave": "T002-T007"
+    },
+    "T009": {
+      "status": "DONE",
+      "did": "Wave 2: LearningStoreInterface, A1 Unit 1 seed (12 exercises), pure per-type graders with 45 tests, LearningApiService",
+      "files": [
+        "backend/lms-core/internal/store/store.go",
+        "backend/lms-core/internal/store/migrations/003_seed_a1_unit1.sql",
+        "backend/lms-core/internal/service/grading.go",
+        "backend/lms-core/internal/service/grading_test.go",
+        "frontend/src/app/core/services/learning-api.service.ts"
+      ],
+      "wave": "T008-T011"
+    },
+    "T011": {
+      "status": "DONE",
+      "did": "Wave 2: LearningStoreInterface, A1 Unit 1 seed (12 exercises), pure per-type graders with 45 tests, LearningApiService",
+      "files": [
+        "backend/lms-core/internal/store/store.go",
+        "backend/lms-core/internal/store/migrations/003_seed_a1_unit1.sql",
+        "backend/lms-core/internal/service/grading.go",
+        "backend/lms-core/internal/service/grading_test.go",
+        "frontend/src/app/core/services/learning-api.service.ts"
+      ],
+      "wave": "T008-T011"
+    },
+    "T008": {
+      "status": "DONE",
+      "did": "Wave 2: LearningStoreInterface, A1 Unit 1 seed (12 exercises), pure per-type graders with 45 tests, LearningApiService",
+      "files": [
+        "backend/lms-core/internal/store/store.go",
+        "backend/lms-core/internal/store/migrations/003_seed_a1_unit1.sql",
+        "backend/lms-core/internal/service/grading.go",
+        "backend/lms-core/internal/service/grading_test.go",
+        "frontend/src/app/core/services/learning-api.service.ts"
+      ],
+      "wave": "T008-T011"
+    },
+    "T010": {
+      "status": "DONE",
+      "did": "Wave 2: LearningStoreInterface, A1 Unit 1 seed (12 exercises), pure per-type graders with 45 tests, LearningApiService",
+      "files": [
+        "backend/lms-core/internal/store/store.go",
+        "backend/lms-core/internal/store/migrations/003_seed_a1_unit1.sql",
+        "backend/lms-core/internal/service/grading.go",
+        "backend/lms-core/internal/service/grading_test.go",
+        "frontend/src/app/core/services/learning-api.service.ts"
+      ],
+      "wave": "T008-T011"
+    },
+    "T012": {
+      "status": "DONE",
+      "did": "Wave 3: LearningStore (catalog with progress, lesson, submission with 409 duplicate guard, transactional idempotent completion) + 6 store tests; MockLearningStore; migration-count assertions updated, full store suite green",
+      "files": [
+        "backend/lms-core/internal/store/learning_store.go",
+        "backend/lms-core/internal/store/learning_store_test.go",
+        "backend/lms-core/internal/transport/testutil.go",
+        "backend/lms-core/internal/store/sqlite_test.go",
+        "backend/lms-core/internal/store/migration_rollback_test.go",
+        "backend/lms-core/internal/store/level_store_test.go"
+      ],
+      "wave": "T012-T014"
+    },
+    "T013": {
+      "status": "DONE",
+      "did": "Wave 3: LearningStore (catalog with progress, lesson, submission with 409 duplicate guard, transactional idempotent completion) + 6 store tests; MockLearningStore; migration-count assertions updated, full store suite green",
+      "files": [
+        "backend/lms-core/internal/store/learning_store.go",
+        "backend/lms-core/internal/store/learning_store_test.go",
+        "backend/lms-core/internal/transport/testutil.go",
+        "backend/lms-core/internal/store/sqlite_test.go",
+        "backend/lms-core/internal/store/migration_rollback_test.go",
+        "backend/lms-core/internal/store/level_store_test.go"
+      ],
+      "wave": "T012-T014"
+    },
+    "T014": {
+      "status": "DONE",
+      "did": "Wave 3: LearningStore (catalog with progress, lesson, submission with 409 duplicate guard, transactional idempotent completion) + 6 store tests; MockLearningStore; migration-count assertions updated, full store suite green",
+      "files": [
+        "backend/lms-core/internal/store/learning_store.go",
+        "backend/lms-core/internal/store/learning_store_test.go",
+        "backend/lms-core/internal/transport/testutil.go",
+        "backend/lms-core/internal/store/sqlite_test.go",
+        "backend/lms-core/internal/store/migration_rollback_test.go",
+        "backend/lms-core/internal/store/level_store_test.go"
+      ],
+      "wave": "T012-T014"
+    },
+    "T015": {
+      "status": "DONE",
+      "did": "Wave 4: LearningHandler with four pinned endpoints (level validation, answer-key stripping, server-side grading, 401/403/404/400/409 paths) + 14 mock-based unit tests",
+      "files": [
+        "backend/lms-core/internal/transport/learning_handler.go",
+        "backend/lms-core/internal/transport/learning_handler_test.go"
+      ]
+    },
+    "T016": {
+      "status": "DONE",
+      "did": "Wave 5: four learning routes registered in NewRouter (Go 1.22 patterns behind TrustedGatewayMiddleware), store-handler-router wired in main.go, all 9 NewRouter call sites updated, router-level 401 wiring test added",
+      "files": [
+        "backend/lms-core/internal/transport/router.go",
+        "backend/lms-core/cmd/api/main.go",
+        "backend/lms-core/internal/transport/router_test.go",
+        "backend/lms-core/internal/transport/integration_test.go"
+      ]
+    },
+    "T017": {
+      "status": "DONE",
+      "did": "Wave 6: learning integration suite through the real router over temp SQLite (catalog, lesson stripping, wrong/correct grading, 409 duplicate, 400 malformed, 404 unknowns, idempotent completion, progress visibility, 401 missing auth) - 13 subtests green",
+      "files": [
+        "backend/lms-core/internal/transport/integration_test.go"
+      ]
+    },
+    "T018": {
+      "status": "DONE",
+      "did": "US1 wave 1 (tests): LessonPlayerStore lifecycle/submit/complete spec + all six component specs (drag-drop, matching, guess, theory, feedback, summary) - 60 tests green",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ],
+      "wave": "T018-T024"
+    },
+    "T025": {
+      "status": "DONE",
+      "did": "LessonPlayerStore signalStore providedIn root with withState/withComputed/withMethods; submit/complete via LearningApiService",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.ts"
+      ]
+    },
+    "T026": {
+      "status": "DONE",
+      "did": "Standalone LucideIconComponent with inline lucide SVG paths (speaker/check/cross/hint/arrow/reset); no NgModule, no new dependency",
+      "files": [
+        "frontend/src/app/features/learning/components/lucide-icon.component.ts"
+      ]
+    },
+    "T027": {
+      "status": "DONE",
+      "did": "SpeakButtonComponent via SpeechService normal + 0.8x slow; hidden when speech unsupported",
+      "files": [
+        "frontend/src/app/features/learning/components/speak-button.component.ts"
+      ]
+    },
+    "T019": {
+      "status": "DONE",
+      "did": "US1 wave 1 (tests): LessonPlayerStore lifecycle/submit/complete spec + all six component specs (drag-drop, matching, guess, theory, feedback, summary) - 60 tests green",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ],
+      "wave": "T018-T024"
+    },
+    "T028": {
+      "status": "DONE",
+      "did": "DragDropSentenceComponent: CDK drag-drop + tap-to-place word chips into slots, emits {slots} answer; fixed arrayMove removal and replace-occupied-slot path",
+      "files": [
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.html",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.scss"
+      ]
+    },
+    "T020": {
+      "status": "DONE",
+      "did": "US1 wave 1 (tests): LessonPlayerStore lifecycle/submit/complete spec + all six component specs (drag-drop, matching, guess, theory, feedback, summary) - 60 tests green",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ],
+      "wave": "T018-T024"
+    },
+    "T029": {
+      "status": "DONE",
+      "did": "MatchingPuzzleComponent: clue/pronoun tiles pair by tap with snap-lock and release-reset, emits {pairs} in clue order for server grading (per-attempt correctness stays server-side per FR-005 strip + no-client-grading non-goal)",
+      "files": [
+        "frontend/src/app/features/learning/components/matching-puzzle.component.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.html",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.scss"
+      ]
+    },
+    "T021": {
+      "status": "DONE",
+      "did": "US1 wave 1 (tests): LessonPlayerStore lifecycle/submit/complete spec + all six component specs (drag-drop, matching, guess, theory, feedback, summary) - 60 tests green",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ],
+      "wave": "T018-T024"
+    },
+    "T030": {
+      "status": "DONE",
+      "did": "GuessTheWordComponent: letter slots from typed letters (answer length never reaches client, FR-005), A-Z tiles, host keydown, 2-level Hint control, SpeakButton audio cue, emits word for server grading",
+      "files": [
+        "frontend/src/app/features/learning/components/guess-the-word.component.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.html",
+        "frontend/src/app/features/learning/components/guess-the-word.component.scss"
+      ]
+    },
+    "T023": {
+      "status": "DONE",
+      "did": "US1 wave 1 (tests): LessonPlayerStore lifecycle/submit/complete spec + all six component specs (drag-drop, matching, guess, theory, feedback, summary) - 60 tests green",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ],
+      "wave": "T018-T024"
+    },
+    "T032": {
+      "status": "DONE",
+      "did": "FeedbackBannerComponent: slide-up panel honoring prefers-reduced-motion, pinned SubmitResult fields, answer formatter for string-array and pair shapes, viewChild focus to Continue",
+      "files": [
+        "frontend/src/app/features/learning/components/feedback-banner.component.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.html",
+        "frontend/src/app/features/learning/components/feedback-banner.component.scss"
+      ]
+    },
+    "T022": {
+      "status": "DONE",
+      "did": "US1 wave 1 (tests): LessonPlayerStore lifecycle/submit/complete spec + all six component specs (drag-drop, matching, guess, theory, feedback, summary) - 60 tests green",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ],
+      "wave": "T018-T024"
+    },
+    "T031": {
+      "status": "DONE",
+      "did": "TheoryCardsComponent: color-coded flashcards with flip-to-study, Spanish toggle, SpeakButton example audio, FR-014 completion gate emitting startPractice",
+      "files": [
+        "frontend/src/app/features/learning/components/theory-cards.component.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.html",
+        "frontend/src/app/features/learning/components/theory-cards.component.scss"
+      ]
+    },
+    "T024": {
+      "status": "DONE",
+      "did": "US1 wave 1 (tests): LessonPlayerStore lifecycle/submit/complete spec + all six component specs (drag-drop, matching, guess, theory, feedback, summary) - 60 tests green",
+      "files": [
+        "frontend/src/app/core/store/lesson-player.store.spec.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.spec.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.spec.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.spec.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.spec.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.spec.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.spec.ts"
+      ],
+      "wave": "T018-T024"
+    },
+    "T033": {
+      "status": "DONE",
+      "did": "LessonSummaryComponent: canvas-confetti once on ngAfterViewInit guarded + matchMedia reduced-motion skip, stats grid, continue-to-next-lesson output",
+      "files": [
+        "frontend/src/app/features/learning/components/lesson-summary.component.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.html",
+        "frontend/src/app/features/learning/components/lesson-summary.component.scss"
+      ]
+    },
+    "T034": {
+      "status": "DONE",
+      "did": "LessonPlayerComponent three-stage shell theory/practice/summary driven by LessonPlayerStore; per-type game rendering keyed by exercise id via @for track, payload narrowing from stripped server shapes, feedback banner between exercises, progress bar + step rail, retry on error",
+      "files": [
+        "frontend/src/app/features/learning/lesson-player.component.ts",
+        "frontend/src/app/features/learning/lesson-player.component.html",
+        "frontend/src/app/features/learning/lesson-player.component.scss"
+      ]
+    },
+    "T035": {
+      "status": "DONE",
+      "did": "Lazy sign-in-protected route learning/:lessonId with canActivate authGuard and loadComponent, inserted before the terminal ** redirect; verified via ng build lazy chunk",
+      "files": [
+        "frontend/src/app/app.routes.ts"
+      ]
+    },
+    "T036": {
+      "status": "DONE",
+      "did": "US2: LearningCatalogComponent (server-driven status/score, loading/error/retry, start-lesson navigation) + 8-test spec + lazy catalog route appended after the player route",
+      "files": [
+        "frontend/src/app/features/learning/learning-catalog.component.ts",
+        "frontend/src/app/features/learning/learning-catalog.component.html",
+        "frontend/src/app/features/learning/learning-catalog.component.scss",
+        "frontend/src/app/features/learning/learning-catalog.component.spec.ts",
+        "frontend/src/app/app.routes.ts"
+      ],
+      "wave": "T036-T038"
+    },
+    "T037": {
+      "status": "DONE",
+      "did": "US2: LearningCatalogComponent (server-driven status/score, loading/error/retry, start-lesson navigation) + 8-test spec + lazy catalog route appended after the player route",
+      "files": [
+        "frontend/src/app/features/learning/learning-catalog.component.ts",
+        "frontend/src/app/features/learning/learning-catalog.component.html",
+        "frontend/src/app/features/learning/learning-catalog.component.scss",
+        "frontend/src/app/features/learning/learning-catalog.component.spec.ts",
+        "frontend/src/app/app.routes.ts"
+      ],
+      "wave": "T036-T038"
+    },
+    "T038": {
+      "status": "DONE",
+      "did": "US2: LearningCatalogComponent (server-driven status/score, loading/error/retry, start-lesson navigation) + 8-test spec + lazy catalog route appended after the player route",
+      "files": [
+        "frontend/src/app/features/learning/learning-catalog.component.ts",
+        "frontend/src/app/features/learning/learning-catalog.component.html",
+        "frontend/src/app/features/learning/learning-catalog.component.scss",
+        "frontend/src/app/features/learning/learning-catalog.component.spec.ts",
+        "frontend/src/app/app.routes.ts"
+      ],
+      "wave": "T036-T038"
+    },
+    "T039": {
+      "status": "DONE",
+      "did": "US3: Lesson 2 integration proof through the real router - We/You(plural)/They theory cards, six mixed exercises in seeded order with keys stripped, per-type grading identical to Lesson 1 (3 correct + 3 wrong incl. review), 409 duplicate, 400 malformed, 115 XP awarded once and idempotent, catalog progress isolated per lesson - 13 subtests green",
+      "files": [
+        "backend/lms-core/internal/transport/lesson2_integration_test.go"
+      ]
+    },
+    "T040": {
+      "status": "DONE",
+      "did": "US4: SpeechService spec (en-US voice selection, pinned 0.8x slow rate, graceful degradation on missing/erroring synthesis, empty-text guard) + SpeakButtonComponent spec (play/slow taps, aria-labels, hidden-when-unsupported) - 12 tests green",
+      "files": [
+        "frontend/src/app/core/services/speech.service.spec.ts",
+        "frontend/src/app/features/learning/components/speak-button.component.spec.ts"
+      ],
+      "wave": "T040-T041"
+    },
+    "T041": {
+      "status": "DONE",
+      "did": "US4: SpeechService spec (en-US voice selection, pinned 0.8x slow rate, graceful degradation on missing/erroring synthesis, empty-text guard) + SpeakButtonComponent spec (play/slow taps, aria-labels, hidden-when-unsupported) - 12 tests green",
+      "files": [
+        "frontend/src/app/core/services/speech.service.spec.ts",
+        "frontend/src/app/features/learning/components/speak-button.component.spec.ts"
+      ],
+      "wave": "T040-T041"
+    },
+    "T042": {
+      "status": "DONE",
+      "did": "US5 a11y audit of the four US1 game files: drag-drop (CDK buttons, focus restore, aria-pressed, live region), matching (aria-pressed + paired labels), guess-the-word (physical keyboard, letter-row aria-live added + hint live-region wrapper added), feedback banner (role=status aria-live=polite, focus to Continue) - 2 gaps found and fixed, 50 tests + tsc green after fix",
+      "files": [
+        "frontend/src/app/features/learning/components/guess-the-word.component.html"
+      ]
+    },
+    "T043": {
+      "status": "DONE",
+      "did": "Polish: full validation suites green - go build/vet/test per module (lms-core + gateway-auth), pnpm test 84/84 (13 files), pnpm build initial 319.16 kB under 500 kB budget (SC-004, SC-006); FR-022 audit clean - no any, no new deps, no standalone:true/OnPush/CommonModule/ngClass/ngStyle/template control flow, @Service on both new services, no constructor injection, gateway trust boundary intact (single mux.Handle line reusing lmsProxy, no path rewriting)",
+      "wave": "T043-T044"
+    },
+    "T044": {
+      "status": "DONE",
+      "did": "Polish: full validation suites green - go build/vet/test per module (lms-core + gateway-auth), pnpm test 84/84 (13 files), pnpm build initial 319.16 kB under 500 kB budget (SC-004, SC-006); FR-022 audit clean - no any, no new deps, no standalone:true/OnPush/CommonModule/ngClass/ngStyle/template control flow, @Service on both new services, no constructor injection, gateway trust boundary intact (single mux.Handle line reusing lmsProxy, no path rewriting)",
+      "wave": "T043-T044"
+    },
+    "T045": {
+      "status": "DONE",
+      "did": "T045 convergence remediation: learning UI migrated to Constitution II stack - Tailwind 4 utilities across all 10 templates, Angular Material (flat/stroked buttons, mat-card theory flashcards, mat-spinner loading), SCSS 20.8 kB to 1.25 kB (-94%, keyframes+reduced-motion only), 84/84 tests unmodified, tsc clean, build 329.50 kB initial under 500 kB budget, inline-SVG icons kept per recorded lucide resolution",
+      "files": [
+        "frontend/src/app/features/learning/lesson-player.component.ts",
+        "frontend/src/app/features/learning/lesson-player.component.html",
+        "frontend/src/app/features/learning/lesson-player.component.scss",
+        "frontend/src/app/features/learning/learning-catalog.component.ts",
+        "frontend/src/app/features/learning/learning-catalog.component.html",
+        "frontend/src/app/features/learning/learning-catalog.component.scss",
+        "frontend/src/app/features/learning/components/theory-cards.component.ts",
+        "frontend/src/app/features/learning/components/theory-cards.component.html",
+        "frontend/src/app/features/learning/components/theory-cards.component.scss",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.ts",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.html",
+        "frontend/src/app/features/learning/components/drag-drop-sentence.component.scss",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.ts",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.html",
+        "frontend/src/app/features/learning/components/matching-puzzle.component.scss",
+        "frontend/src/app/features/learning/components/guess-the-word.component.ts",
+        "frontend/src/app/features/learning/components/guess-the-word.component.html",
+        "frontend/src/app/features/learning/components/guess-the-word.component.scss",
+        "frontend/src/app/features/learning/components/feedback-banner.component.ts",
+        "frontend/src/app/features/learning/components/feedback-banner.component.html",
+        "frontend/src/app/features/learning/components/feedback-banner.component.scss",
+        "frontend/src/app/features/learning/components/lesson-summary.component.ts",
+        "frontend/src/app/features/learning/components/lesson-summary.component.html",
+        "frontend/src/app/features/learning/components/lesson-summary.component.scss",
+        "frontend/src/app/features/learning/components/speak-button.component.ts"
+      ]
+    }
+  },
+  "last_action": "implement closeout: batch captured, verify-run receipts next, then --risk and advance to implemented",
+  "risk": {
+    "tier": "high",
+    "computed": "high",
+    "reasons": [
+      "touches .github/workflows/deploy-frontend.yml, .github/workflows/deploy-gateway-auth.yml, .github/workflows/deploy-lms-core.yml and 22 more"
+    ]
+  },
+  "convergeStartedAt": "2026-12-06T15:27:31.030Z",
+  "convergePasses": [
+    {
+      "startedAt": "2026-12-06T14:50:56.767Z",
+      "by": "extension",
+      "finishedAt": "2026-12-06T14:53:07.440Z",
+      "added": [
+        "T045"
+      ]
+    },
+    {
+      "startedAt": "2026-12-06T15:27:31.105Z",
+      "by": "extension",
+      "finishedAt": "2026-12-06T15:27:36.584Z",
+      "added": [],
+      "completed": true
+    }
+  ]
+}
