@@ -55,14 +55,14 @@ func TestRunMigrations_RollbackOnError(t *testing.T) {
 		t.Errorf("expected 6 levels after second migration, got %d", count)
 	}
 
-	// Verify schema_migrations has only one record
+	// Verify schema_migrations has one record per migration file
 	var migrationCount int
 	err = db.QueryRowContext(ctx, "SELECT COUNT(*) FROM schema_migrations").Scan(&migrationCount)
 	if err != nil {
 		t.Fatalf("failed to count migrations: %v", err)
 	}
-	if migrationCount != 1 {
-		t.Errorf("expected 1 migration record, got %d", migrationCount)
+	if migrationCount != 3 {
+		t.Errorf("expected 3 migration records, got %d", migrationCount)
 	}
 }
 
@@ -111,14 +111,14 @@ func TestRunMigrations_TransactionIsolation(t *testing.T) {
 		t.Errorf("expected 6 levels, got %d", count)
 	}
 
-	// Verify both migration records exist
+	// Verify all migration records exist (1 fake + 3 real)
 	var migrationCount int
 	err = db.QueryRowContext(ctx, "SELECT COUNT(*) FROM schema_migrations").Scan(&migrationCount)
 	if err != nil {
 		t.Fatalf("failed to count migrations: %v", err)
 	}
-	if migrationCount != 2 {
-		t.Errorf("expected 2 migration records (1 fake + 1 real), got %d", migrationCount)
+	if migrationCount != 4 {
+		t.Errorf("expected 4 migration records (1 fake + 3 real), got %d", migrationCount)
 	}
 }
 
@@ -255,13 +255,13 @@ func TestSequentialMigrations(t *testing.T) {
 		t.Errorf("expected 6 levels after sequential migrations, got %d", count)
 	}
 
-	// Verify only one migration record
+	// Verify one migration record per migration file
 	var migrationCount int
 	err = db.QueryRowContext(ctx, "SELECT COUNT(*) FROM schema_migrations").Scan(&migrationCount)
 	if err != nil {
 		t.Fatalf("failed to count migrations: %v", err)
 	}
-	if migrationCount != 1 {
-		t.Errorf("expected 1 migration record, got %d", migrationCount)
+	if migrationCount != 3 {
+		t.Errorf("expected 3 migration records, got %d", migrationCount)
 	}
 }

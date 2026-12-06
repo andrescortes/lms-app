@@ -5,7 +5,7 @@ import (
 	"net/http"
 )
 
-func NewRouter(healthHandler *HealthHandler, levelHandler *LevelHandler) http.Handler {
+func NewRouter(healthHandler *HealthHandler, levelHandler *LevelHandler, courseHandler *CourseHandler) http.Handler {
 	mux := http.NewServeMux()
 
 	// monitoring intern
@@ -13,6 +13,8 @@ func NewRouter(healthHandler *HealthHandler, levelHandler *LevelHandler) http.Ha
 
 	// Endpoints protect pedagogy by headers from gateway
 	mux.Handle("GET /api/lms/levels", TrustedGatewayMiddleware(http.HandlerFunc(levelHandler.GetLevels)))
+	mux.Handle("GET /api/lms/courses", TrustedGatewayMiddleware(http.HandlerFunc(courseHandler.GetCourses)))
+	mux.Handle("GET /api/lms/courses/{code}", TrustedGatewayMiddleware(http.HandlerFunc(courseHandler.GetCourse)))
 
 	return recoveryMiddleware(mux)
 }

@@ -192,8 +192,8 @@ func TestRunMigrations_AppliesMigrationOnce(t *testing.T) {
 	if err != nil {
 		t.Fatalf("failed to count migrations: %v", err)
 	}
-	if count != 1 {
-		t.Errorf("expected 1 migration applied, got %d", count)
+	if count != 3 {
+		t.Errorf("expected 3 migrations applied, got %d", count)
 	}
 
 	// Run migrations second time
@@ -201,13 +201,13 @@ func TestRunMigrations_AppliesMigrationOnce(t *testing.T) {
 		t.Fatalf("second RunMigrations failed: %v", err)
 	}
 
-	// Count should still be 1
+	// Count should still be 3
 	err = db.QueryRowContext(ctx, "SELECT COUNT(*) FROM schema_migrations").Scan(&count)
 	if err != nil {
 		t.Fatalf("failed to count migrations after second run: %v", err)
 	}
-	if count != 1 {
-		t.Errorf("expected 1 migration after second run, got %d", count)
+	if count != 3 {
+		t.Errorf("expected 3 migrations after second run, got %d", count)
 	}
 }
 
@@ -287,7 +287,8 @@ func TestRunMigrations_TransactionRollbackOnError(t *testing.T) {
 
 	// Verify migration was recorded with timestamp
 	var version, appliedAt string
-	err = db.QueryRowContext(ctx, "SELECT version, applied_at FROM schema_migrations").Scan(&version, &appliedAt)
+	err = db.QueryRowContext(ctx,
+		"SELECT version, applied_at FROM schema_migrations WHERE version = '001_init_levels.sql'").Scan(&version, &appliedAt)
 	if err != nil {
 		t.Fatalf("failed to query migration record: %v", err)
 	}
@@ -300,8 +301,7 @@ func TestRunMigrations_TransactionRollbackOnError(t *testing.T) {
 }
 
 func TestRunMigrations_MultipleMigrations(t *testing.T) {
-	// This test verifies the migration system can handle multiple files
-	// Since we only have one migration file, we verify the sorting logic
+	// This test verifies the migration system applies multiple files in order
 	tmpDir := t.TempDir()
 	dbPath := filepath.Join(tmpDir, "test.db")
 
@@ -316,14 +316,37 @@ func TestRunMigrations_MultipleMigrations(t *testing.T) {
 		t.Fatalf("RunMigrations failed: %v", err)
 	}
 
-	// Verify the migration was applied in order (only one file, but tests the framework)
-	var version string
-	err = db.QueryRowContext(ctx, "SELECT version FROM schema_migrations ORDER BY applied_at").Scan(&version)
-	if err != nil {
-		t.Fatalf("failed to query migration version: %v", err)
+	// Verify all migrations were applied and are queryable in version order
+	expectedVersions := []string{
+		"001_init_levels.sql",
+		"002_curriculum.sql",
+		"003_seed_a1_english.sql",
 	}
-	if version != "001_init_levels.sql" {
-		t.Errorf("expected first migration '001_init_levels.sql', got '%s'", version)
+	rows, err := db.QueryContext(ctx, "SELECT version FROM schema_migrations ORDER BY version")
+	if err != nil {
+		t.Fatalf("failed to query migration versions: %v", err)
+	}
+	defer rows.Close()
+
+	var applied []string
+	for rows.Next() {
+		var version string
+		if err := rows.Scan(&version); err != nil {
+			t.Fatalf("failed to scan migration version: %v", err)
+		}
+		applied = append(applied, version)
+	}
+	if err := rows.Err(); err != nil {
+		t.Fatalf("rows iteration failed: %v", err)
+	}
+
+	if len(applied) != len(expectedVersions) {
+		t.Fatalf("expected %d applied migrations, got %d (%v)", len(expectedVersions), len(applied), applied)
+	}
+	for i, expected := range expectedVersions {
+		if applied[i] != expected {
+			t.Errorf("migration %d: expected '%s', got '%s'", i, expected, applied[i])
+		}
 	}
 }
 

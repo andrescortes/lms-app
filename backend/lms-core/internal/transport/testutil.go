@@ -84,6 +84,29 @@ func (m *MockLevelStore) ListLevels(ctx context.Context) ([]model.CEFRLevel, err
 // Ensure MockLevelStore implements LevelStoreInterface
 var _ store.LevelStoreInterface = (*MockLevelStore)(nil)
 
+// MockCourseStore is a mock implementation of the CourseStoreInterface for testing.
+type MockCourseStore struct {
+	ListCoursesByLevelFunc func(ctx context.Context, cefrLevel string) ([]model.Course, error)
+	GetCourseByCodeFunc    func(ctx context.Context, code string) (*model.CourseDetail, error)
+}
+
+func (m *MockCourseStore) ListCoursesByLevel(ctx context.Context, cefrLevel string) ([]model.Course, error) {
+	if m.ListCoursesByLevelFunc != nil {
+		return m.ListCoursesByLevelFunc(ctx, cefrLevel)
+	}
+	return nil, nil
+}
+
+func (m *MockCourseStore) GetCourseByCode(ctx context.Context, code string) (*model.CourseDetail, error) {
+	if m.GetCourseByCodeFunc != nil {
+		return m.GetCourseByCodeFunc(ctx, code)
+	}
+	return nil, nil
+}
+
+// Ensure MockCourseStore implements CourseStoreInterface
+var _ store.CourseStoreInterface = (*MockCourseStore)(nil)
+
 // testLevels returns a standard set of test levels.
 func testLevels() []model.CEFRLevel {
 	return []model.CEFRLevel{
