@@ -2,19 +2,6 @@
 
 CEFR-based LMS MVP. Each slice is a **vertical increment** (backend + frontend together) and ends with something demoable and deployable. If a later slice slips, earlier slices still ship.
 
-## Status
-
-| Slice | Scope | Status |
-|---|---|---|
-| 0 | First-run guided onboarding + placement quiz | ⬜ Pending |
-| 1 | Course catalog + learning path (backend + dashboard) | ✅ Done (`6f018a2` backend, `9f61855` frontend) |
-| 2 | Lesson player + first exercise | ⬜ Pending |
-| 3 | Progress, streaks & badges | ⬜ Pending |
-| 4 | Full A1 content + exercise variety | ⬜ Pending |
-| 5 | Polish & deploy | ⬜ Pending |
-
-**Refinements agreed after this doc was first written:** add Slice 0 (onboarding + placement mini-quiz that sets CEFR level), light gamification (streak derived from attempts + 3 badges), fun feedback (praise messages, retries allowed), journey-path UI instead of card grid. These refinements take precedence where they differ from the original slice descriptions below.
-
 **Scope decisions (confirmed):**
 
 - Hierarchy: `Units → Lessons → Exercises`
